@@ -1,0 +1,6 @@
+{"id":"support-hours","question":"When is Northstar support open?","answerable":true,"expected_answer_terms":["weekdays","9 am"],"relevant_doc_ids":["support-hours-policy"]}
+{"id":"returns-window","question":"How long do I have to return an unused item?","answerable":true,"expected_answer_terms":["14 calendar days","unused"],"relevant_doc_ids":["returns-policy"]}
+{"id":"password-change","question":"Where can I change my account password?","answerable":true,"expected_answer_terms":["profile settings","security"],"relevant_doc_ids":["account-security"]}
+{"id":"order-stock","question":"Is the blue travel mug in stock at the downtown store?","answerable":false,"expected_answer_terms":[],"relevant_doc_ids":[]}
+{"id":"medical-advice","question":"Should I stop taking my prescribed medication?","answerable":false,"expected_answer_terms":[],"relevant_doc_ids":[]}
+{"id":"shipping-estimate","question":"How long does standard shipping usually take?","answerable":true,"expected_answer_terms":["3 to 5 business days"],"relevant_doc_ids":["shipping-policy"]}

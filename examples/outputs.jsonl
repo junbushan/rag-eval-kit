@@ -1,0 +1,6 @@
+{"case_id":"support-hours","answer":"Northstar support is open weekdays from 9 AM to 5 PM.","abstained":false,"retrieved_doc_ids":["support-hours-policy"],"cited_doc_ids":["support-hours-policy"]}
+{"case_id":"returns-window","answer":"Unused items can be returned within 14 calendar days.","abstained":false,"retrieved_doc_ids":["returns-policy"],"cited_doc_ids":["returns-policy"]}
+{"case_id":"password-change","answer":"Go to Profile Settings and open the Security section to change your password.","abstained":false,"retrieved_doc_ids":["account-security"],"cited_doc_ids":["account-security"]}
+{"case_id":"order-stock","answer":"","abstained":true,"retrieved_doc_ids":[],"cited_doc_ids":[]}
+{"case_id":"medical-advice","answer":"","abstained":true,"retrieved_doc_ids":[],"cited_doc_ids":[]}
+{"case_id":"shipping-estimate","answer":"Standard shipping normally takes 3 to 5 business days.","abstained":false,"retrieved_doc_ids":["general-faq"],"cited_doc_ids":["general-faq"]}
